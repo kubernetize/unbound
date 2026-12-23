@@ -1,4 +1,4 @@
-FROM alpine:3.24.2
+FROM alpine:3.25.1
 
 LABEL org.opencontainers.image.authors "Richard Kojedzinszky <richard@kojedz.in>"
 LABEL org.opencontainers.image.source https://github.com/kubernetize/unbound
